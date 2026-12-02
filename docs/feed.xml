@@ -5,7 +5,37 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Fri, 27 Nov 2026 08:02:58 Z</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:07:26 Z</lastBuildDate>
+    <item
+      Revision="8.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-87564</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-87564: Type confusion in V8</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 01 Dec 2026 01:30:30 -0800</pubDate>
+    </item>
+    <item
+      Revision="4.0000000000">
+      <guid
+        isPermaLink="false">CVE-2022-35737</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-35737</link>
+      <category>CVE</category>
+      <title>CVE-2022-35737 MITRE: CVE-2022-35737 SQLite allows an array-bounds overflow</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 01 Dec 2026 01:06:39 -0800</pubDate>
+    </item>
+    <item
+      Revision="3.0000000000">
+      <guid
+        isPermaLink="false">CVE-2023-35373</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373</link>
+      <category>CVE</category>
+      <title>CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 01 Dec 2026 01:12:07 -0800</pubDate>
+    </item>
     <item
       Revision="3.0000000000">
       <guid
@@ -54521,136 +54551,6 @@ Google is aware that an exploit for CVE-2026-85046 exists in the wild.</descript
       <title>CVE-2026-50376 Windows Remote Desktop Client Information Disclosure Vulnerability</title>
       <description>Acknowledgement added. This is an informational change only.</description>
       <pubDate>Wed, 02 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-64899</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-64899</link>
-      <category>CVE</category>
-      <title>CVE-2026-64899 Microsoft Office Information Disclosure Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-65775</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65775</link>
-      <category>CVE</category>
-      <title>CVE-2026-65775 Windows Win32k Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-65776</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65776</link>
-      <category>CVE</category>
-      <title>CVE-2026-65776 Windows Win32k Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62823</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62823</link>
-      <category>CVE</category>
-      <title>CVE-2026-62823 Windows DHCP Server Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62889</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62889</link>
-      <category>CVE</category>
-      <title>CVE-2026-62889 Windows Secure Socket Tunneling Protocol (SSTP) Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-59134</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59134</link>
-      <category>CVE</category>
-      <title>CVE-2026-59134 Remote Desktop Client Remote Code Execution Vulnerability</title>
-      <description>Acknowledgement Updated</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-49177</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-49177</link>
-      <category>CVE</category>
-      <title>CVE-2026-49177 Windows TCP/IP Information Disclosure Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-55134</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55134</link>
-      <category>CVE</category>
-      <title>CVE-2026-55134 Microsoft Word Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-50448</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50448</link>
-      <category>CVE</category>
-      <title>CVE-2026-50448 Windows NTFS Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-50344</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50344</link>
-      <category>CVE</category>
-      <title>CVE-2026-50344 Windows OLE Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-50462</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50462</link>
-      <category>CVE</category>
-      <title>CVE-2026-50462 Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability</title>
-      <description>Acknowledgement Updated</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-26174</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26174</link>
-      <category>CVE</category>
-      <title>CVE-2026-26174 Windows Server Update Service (WSUS) Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 31 Aug 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-68821</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68821</link>
-      <category>CVE</category>
-      <title>CVE-2026-68821 Windows Package Manager Elevation of Privilege Vulnerability</title>
-      <description>Changes made to the security updates links and information.  This is an informational change only.</description>
-      <pubDate>Sat, 29 Aug 2026 07:00:00 -0700</pubDate>
     </item>
   </channel>
 </rss>
