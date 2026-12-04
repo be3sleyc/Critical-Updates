@@ -5,7 +5,47 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Wed, 02 Dec 2026 19:30:33 Z</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:20:53 Z</lastBuildDate>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-69515</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515</link>
+      <category>CVE</category>
+      <title>CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability</title>
+      <description>&lt;p&gt;Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-133300</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300</link>
+      <category>CVE</category>
+      <title>CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability</title>
+      <description>&lt;p&gt;Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-118743</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743</link>
+      <category>CVE</category>
+      <title>CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability</title>
+      <description>&lt;p&gt;Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-139934</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934</link>
+      <category>CVE</category>
+      <title>CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability</title>
+      <description>&lt;p&gt;Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
     <item
       Revision="1.2000000000">
       <guid
@@ -54401,46 +54441,6 @@ Google is aware that an exploit for CVE-2026-85046 exists in the wild.</descript
       <title>CVE-2026-50376 Windows Remote Desktop Client Information Disclosure Vulnerability</title>
       <description>Acknowledgment updated</description>
       <pubDate>Fri, 04 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-58641</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58641</link>
-      <category>CVE</category>
-      <title>CVE-2026-58641 .NET Elevation of Privilege Vulnerability</title>
-      <description>Added SkiaSharp 4.151.2 to the affected software table.</description>
-      <pubDate>Thu, 03 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="2.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-58612</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58612</link>
-      <category>CVE</category>
-      <title>CVE-2026-58612 PowerShell Information Disclosure Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Thu, 03 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62815</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62815</link>
-      <category>CVE</category>
-      <title>CVE-2026-62815 Microsoft QUIC Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Thu, 03 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="2.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69414</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69414</link>
-      <category>CVE</category>
-      <title>CVE-2026-69414 Microsoft Defender Elevation of Privilege Vulnerability</title>
-      <description>Microsoft has released an update to the Microsoft Malware Protection Engine that addresses the vulnerability identified by CVE-2026-69414.  Please see the FAQ for more information on how to check if the new version has been installed.</description>
-      <pubDate>Thu, 03 Sep 2026 07:00:00 -0700</pubDate>
     </item>
   </channel>
 </rss>
