@@ -5,7 +5,47 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Thu, 03 Dec 2026 23:20:53 Z</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:07:21 Z</lastBuildDate>
+    <item
+      Revision="5.0000000000">
+      <guid
+        isPermaLink="false">CVE-2024-7532</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532</link>
+      <category>CVE</category>
+      <title>Chromium: CVE-2024-7533 Use after free in Sharing</title>
+      <description>Information published.</description>
+      <pubDate>Sat, 05 Dec 2026 01:17:09 -0800</pubDate>
+    </item>
+    <item
+      Revision="4.0000000000">
+      <guid
+        isPermaLink="false">CVE-2025-6558</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558</link>
+      <category>CVE</category>
+      <title>Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU</title>
+      <description>Information published.</description>
+      <pubDate>Sat, 05 Dec 2026 01:14:58 -0800</pubDate>
+    </item>
+    <item
+      Revision="6.0000000000">
+      <guid
+        isPermaLink="false">CVE-2023-1531</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531</link>
+      <category>CVE</category>
+      <title>Chromium: CVE-2023-1531 Use after free in ANGLE</title>
+      <description>Information published.</description>
+      <pubDate>Sat, 05 Dec 2026 01:14:29 -0800</pubDate>
+    </item>
+    <item
+      Revision="5.0000000000">
+      <guid
+        isPermaLink="false">CVE-2025-10502</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502</link>
+      <category>CVE</category>
+      <title>Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE</title>
+      <description>Information published.</description>
+      <pubDate>Sat, 05 Dec 2026 01:17:18 -0800</pubDate>
+    </item>
     <item
       Revision="1.0000000000">
       <guid
@@ -54431,16 +54471,6 @@ Google is aware that an exploit for CVE-2026-85046 exists in the wild.</descript
       <title>CVE-2026-69845 Windows DHCP Server Remote Code Execution Vulnerability</title>
       <description>&lt;p&gt;Heap-based buffer overflow in Windows DHCP Server allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
       <pubDate>Tue, 08 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-50376</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50376</link>
-      <category>CVE</category>
-      <title>CVE-2026-50376 Windows Remote Desktop Client Information Disclosure Vulnerability</title>
-      <description>Acknowledgment updated</description>
-      <pubDate>Fri, 04 Sep 2026 07:00:00 -0700</pubDate>
     </item>
   </channel>
 </rss>
