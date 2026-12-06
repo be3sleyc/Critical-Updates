@@ -5,7 +5,207 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Sat, 05 Dec 2026 08:07:21 Z</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:22:46 Z</lastBuildDate>
+    <item
+      Revision="4.0000000000">
+      <guid
+        isPermaLink="false">CVE-2021-24112</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112</link>
+      <category>CVE</category>
+      <title>CVE-2021-24112 .NET Core Remote Code Execution Vulnerability</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:18:01 -0800</pubDate>
+    </item>
+    <item
+      Revision="3.0000000000">
+      <guid
+        isPermaLink="false">CVE-2023-50387</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387</link>
+      <category>CVE</category>
+      <title>CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:07:57 -0800</pubDate>
+    </item>
+    <item
+      Revision="5.0000000000">
+      <guid
+        isPermaLink="false">CVE-2025-6558</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558</link>
+      <category>CVE</category>
+      <title>Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:14:34 -0800</pubDate>
+    </item>
+    <item
+      Revision="7.0000000000">
+      <guid
+        isPermaLink="false">CVE-2023-1531</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531</link>
+      <category>CVE</category>
+      <title>Chromium: CVE-2023-1531 Use after free in ANGLE</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:24:38 -0800</pubDate>
+    </item>
+    <item
+      Revision="3.0000000000">
+      <guid
+        isPermaLink="false">CVE-2024-21626</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626</link>
+      <category>CVE</category>
+      <title>CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:10:05 -0800</pubDate>
+    </item>
+    <item
+      Revision="3.0000000000">
+      <guid
+        isPermaLink="false">CVE-2024-21907</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907</link>
+      <category>CVE</category>
+      <title>CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:10:11 -0800</pubDate>
+    </item>
+    <item
+      Revision="8.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-87612</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-87612: Type confusion in V8</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:28:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="7.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-87587</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-87587: Use after free in V8</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:27:49 -0800</pubDate>
+    </item>
+    <item
+      Revision="7.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-91728</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-91728: Integer overflow</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:31:54 -0800</pubDate>
+    </item>
+    <item
+      Revision="8.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-87625</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87625</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-87625: Use after free in V8</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:28:06 -0800</pubDate>
+    </item>
+    <item
+      Revision="8.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-87601</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87601</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-87601: Race condition in V8</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:27:55 -0800</pubDate>
+    </item>
+    <item
+      Revision="9.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-87536</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87536</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-87536: Use after free in V8</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:27:43 -0800</pubDate>
+    </item>
+    <item
+      Revision="9.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-87489</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87489</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-87489: Memory corruption in V8</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:27:37 -0800</pubDate>
+    </item>
+    <item
+      Revision="7.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-91745</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-91745: Use after free</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:32:02 -0800</pubDate>
+    </item>
+    <item
+      Revision="3.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-21413</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21413</link>
+      <category>CVE</category>
+      <title>CVE-2026-21413 Raw Image Extension Remote Code Execution Vulnerability</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:06:57 -0800</pubDate>
+    </item>
+    <item
+      Revision="12.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-111497</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497</link>
+      <category>CVE</category>
+      <title>CVE-2026-111497 Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:07:01 -0800</pubDate>
+    </item>
+    <item
+      Revision="3.0000000000">
+      <guid
+        isPermaLink="false">CVE-2024-4558</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4558</link>
+      <category>CVE</category>
+      <title>Chromium: CVE-2024-4558 Use after free in ANGLE</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:14:56 -0800</pubDate>
+    </item>
+    <item
+      Revision="3.0000000000">
+      <guid
+        isPermaLink="false">CVE-2024-4058</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-4058</link>
+      <category>CVE</category>
+      <title>Chromium: CVE-2024-4058 Type Confusion in ANGLE</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:14:37 -0800</pubDate>
+    </item>
+    <item
+      Revision="3.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-1220</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-1220</link>
+      <category>CVE</category>
+      <title>Chromium: CVE-2026-1220 Race in V8</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:11:29 -0800</pubDate>
+    </item>
+    <item
+      Revision="6.0000000000">
+      <guid
+        isPermaLink="false">CVE-2025-10502</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502</link>
+      <category>CVE</category>
+      <title>Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE</title>
+      <description>Information published.</description>
+      <pubDate>Sun, 06 Dec 2026 01:17:45 -0800</pubDate>
+    </item>
     <item
       Revision="5.0000000000">
       <guid
