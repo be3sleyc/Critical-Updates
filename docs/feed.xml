@@ -5,7 +5,47 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Sun, 06 Dec 2026 08:22:46 Z</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:07:10 Z</lastBuildDate>
+    <item
+      Revision="7.0000000000">
+      <guid
+        isPermaLink="false">CVE-2023-44487</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-44487</link>
+      <category>CVE</category>
+      <title>CVE-2023-44487 MITRE: CVE-2023-44487 HTTP/2 Rapid Reset Attack</title>
+      <description>Information published.</description>
+      <pubDate>Mon, 07 Dec 2026 01:15:08 -0800</pubDate>
+    </item>
+    <item
+      Revision="3.0000000000">
+      <guid
+        isPermaLink="false">CVE-2023-0464</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-0464</link>
+      <category>CVE</category>
+      <title>CVE-2023-0464 OpenSSL: CVE-2023-0464 Excessive Resource Usage Verifying X.509 Policy Constraints</title>
+      <description>Information published.</description>
+      <pubDate>Mon, 07 Dec 2026 01:14:23 -0800</pubDate>
+    </item>
+    <item
+      Revision="5.0000000000">
+      <guid
+        isPermaLink="false">CVE-2024-38517</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38517</link>
+      <category>CVE</category>
+      <title>CVE-2024-38517 Github: CVE-2024-38517 TenCent RapidJSON Elevation of Privilege Vulnerability</title>
+      <description>Information published.</description>
+      <pubDate>Mon, 07 Dec 2026 01:19:43 -0800</pubDate>
+    </item>
+    <item
+      Revision="3.0000000000">
+      <guid
+        isPermaLink="false">CVE-2024-39684</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-39684</link>
+      <category>CVE</category>
+      <title>CVE-2024-39684 Github: CVE-2024-39684 TenCent RapidJSON Elevation of Privilege Vulnerability</title>
+      <description>Information published.</description>
+      <pubDate>Mon, 07 Dec 2026 01:19:52 -0800</pubDate>
+    </item>
     <item
       Revision="4.0000000000">
       <guid
