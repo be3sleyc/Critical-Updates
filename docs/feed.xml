@@ -5,7 +5,17 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Wed, 09 Dec 2026 18:49:59 Z</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:30:28 Z</lastBuildDate>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-122215</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215</link>
+      <category>CVE</category>
+      <title>CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability</title>
+      <description>Added Window software to the Security Updates table.  Customers that are running supported version of Windows are encouraged to update to the indicated version to be protected from this vulnerability.</description>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
     <item
       Revision="2.0000000000">
       <guid
@@ -14,6 +24,16 @@
       <category>CVE</category>
       <title>CVE-2026-142748 .NET Framework Remote Code Execution Vulnerability</title>
       <description>Removed incorrectly added rows from the Security Updates table.  This is an informational change only.</description>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-136558</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558</link>
+      <category>CVE</category>
+      <title>CVE-2026-136558 Microsoft Azure Kubernetes Service Elevation of Privilege Vulnerability</title>
+      <description>Added FAQ information. This is an informational change only.</description>
       <pubDate>Wed, 09 Dec 2026 08:00:00 -0800</pubDate>
     </item>
     <item
