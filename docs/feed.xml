@@ -5,7 +5,17 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Fri, 11 Dec 2026 20:48:23 Z</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:16:32 Z</lastBuildDate>
+    <item
+      Revision="2.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-105519</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519</link>
+      <category>CVE</category>
+      <title>CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability</title>
+      <description>Updated FAQ information. This is an informational change only.</description>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
     <item
       Revision="2.0000000000">
       <guid
@@ -59549,76 +59559,6 @@ The update addresses the vulnerability by correcting how the .NET web applicatio
       <title>CVE-2026-62721 Windows User-Mode Power Service (UMPS) Elevation of Privilege Vulnerability</title>
       <description>The CVE was updated with links to security updates for Windows 11, version 26H1, 25H2, and 24H2 to address a missed fix. Microsoft recommends installing these updates as soon as possible.</description>
       <pubDate>Mon, 14 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-76017</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-76017</link>
-      <category>CVE</category>
-      <title>Chromium CVE-2026-76017:  Use after free in Chromoting</title>
-      <description>This CVE was assigned by Chrome.  Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Fri, 11 Sep 2026 18:01:52 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-76018</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-76018</link>
-      <category>CVE</category>
-      <title>Chromium CVE-2026-76018:  Privilege elevation in Import</title>
-      <description>This CVE was assigned by Chrome.  Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Fri, 11 Sep 2026 18:01:54 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-76019</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-76019</link>
-      <category>CVE</category>
-      <title>Chromium CVE-2026-76019:  Incorrect authorization in Workers</title>
-      <description>This CVE was assigned by Chrome.  Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Fri, 11 Sep 2026 18:01:56 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-76021</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-76021</link>
-      <category>CVE</category>
-      <title>Chromium CVE-2026-76021:  Use after free in DOM</title>
-      <description>This CVE was assigned by Chrome.  Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Fri, 11 Sep 2026 18:01:57 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-76022</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-76022</link>
-      <category>CVE</category>
-      <title>Chromium CVE-2026-76022:  Buffer overflow in Network</title>
-      <description>This CVE was assigned by Chrome.  Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Fri, 11 Sep 2026 18:01:59 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-76023</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-76023</link>
-      <category>CVE</category>
-      <title>Chromium CVE-2026-76023:  Improper resource control in Linux Toolkit Theming</title>
-      <description>This CVE was assigned by Chrome.  Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
-      <pubDate>Fri, 11 Sep 2026 18:02:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-87491</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87491</link>
-      <category>CVE</category>
-      <title>Chromium CVE-2026-87491:  Out of bounds write in V8</title>
-      <description>This CVE was assigned by Chrome.  Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information. Google is aware that an exploit for CVE-2026-87491 exists in the wild.</description>
-      <pubDate>Fri, 11 Sep 2026 21:56:50 -0700</pubDate>
     </item>
   </channel>
 </rss>
