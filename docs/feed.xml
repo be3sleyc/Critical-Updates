@@ -5,7 +5,97 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Thu, 17 Dec 2026 16:40:07 Z</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:29:40 Z</lastBuildDate>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-109489</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489</link>
+      <category>CVE</category>
+      <title>CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability</title>
+      <description>&lt;p&gt;Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-122186</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186</link>
+      <category>CVE</category>
+      <title>CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability</title>
+      <description>&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-124115</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115</link>
+      <category>CVE</category>
+      <title>CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability</title>
+      <description>&lt;p&gt;Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-124132</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132</link>
+      <category>CVE</category>
+      <title>CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability</title>
+      <description>&lt;p&gt;Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-116716</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716</link>
+      <category>CVE</category>
+      <title>CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability</title>
+      <description>&lt;p&gt;Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-125457</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457</link>
+      <category>CVE</category>
+      <title>CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability</title>
+      <description>&lt;p&gt;Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-125148</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148</link>
+      <category>CVE</category>
+      <title>CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability</title>
+      <description>&lt;p&gt;Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-139928</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928</link>
+      <category>CVE</category>
+      <title>CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability</title>
+      <description>&lt;p&gt;Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-136560</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136560</link>
+      <category>CVE</category>
+      <title>CVE-2026-136560 Azure Synapse Spoofing Vulnerability</title>
+      <description>&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Azure Synapse allows an unauthorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
     <item
       Revision="1.1000000000">
       <guid
