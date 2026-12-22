@@ -5,7 +5,437 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Fri, 18 Dec 2026 23:23:01 Z</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:52:23 Z</lastBuildDate>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-96321</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321</link>
+      <category>CVE</category>
+      <title>CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-105537</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537</link>
+      <category>CVE</category>
+      <title>CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141687</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141687: Use after free in SVG in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:28:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141701</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141701: Use after free in Chromoting in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:28:06 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141714</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:28:12 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141726</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:28:19 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141760</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:28:25 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141774</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:28:39 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141782</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:28:46 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141766</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141766: Use after free in Network in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:28:32 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141859</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141859</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141859: Use after free in FedCM in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:29:04 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141849</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141849</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141849: Uninitialized resource in GPU in Google Chrome on on Windows</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:28:58 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141843</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141843</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141843: Use after free in PDF in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:28:52 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141889</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141889</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141889: Use after free in Plugins in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:29:39 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141882</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141882</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141882: Use after free in Input in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:29:27 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141881</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141881</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141881: Use after free in Animation in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:29:21 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141906</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141906</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141906: Out of bounds read in FileSystem in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:30:02 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141891</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141891</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141891: Information leak in Input in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:29:46 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141879</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141879</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141879: Use after free in GarbageCollection in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:29:16 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141900</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141900</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141900: Out of bounds read in Network in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:29:53 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141872</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141872</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141872: Buffer overflow in V8 in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:29:10 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141884</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141884</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141884: Use after free in FedCM in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:29:33 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-134401</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-134401: Improper input validation in Variations in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 00:27:53 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141751</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141751</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141751: Use after free in Writing Assistance in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141823</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141823</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141823: Use after free in Accessibility in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141858</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141858</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141858: Use after free in WebRTC in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141800</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141800</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141800: Incorrect authorization in FileSystem in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141908</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141908: Use after free in FedCM in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141842</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141842</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141842: Incorrect authorization in FileSystem in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141702</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141702</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141702: Use after free in PageInfo in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-153237</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153237</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-153237: Concurrent execution using shared resource with improper synchronization in V8 in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-153241</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153241</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-153241: Buffer overflow in Tint in Google Chrome on on Android</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-141762</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141762</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-141762: Incorrect authorization in Input in Google Chrome</title>
+      <description>Information published.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-155242</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155242</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-155242: Use after free in FileAPI in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-155251</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155251</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-155251: Concurrent execution using shared resource with improper synchronization in Interstitials in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-155244</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155244</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-155244: Incorrect authorization in Downloads in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-155248</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155248</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-155248: Use after free in FileSystem in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-155247</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155247</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-155247: Use after free in Prerender in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-155250</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155250</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-155250: Improper state validation in Storage in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-155255</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155255</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-155255: Non-equivalent data transformation in TrustedWebActivities in Google Chrome on on Android</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-155252</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155252</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-155252: Integer overflow in Scroll in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-155257</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155257</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-155257: Incorrect authorization in Scroll in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.0000000000">
+      <guid
+        isPermaLink="false">CVE-2026-155256</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-155256</link>
+      <category>CVE</category>
+      <title>Chromium CVE-2026-155256: UI misrepresentation in Animation in Google Chrome</title>
+      <description>This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.</description>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
     <item
       Revision="1.0000000000">
       <guid
@@ -61119,226 +61549,6 @@ The update addresses the vulnerability by correcting how the .NET web applicatio
       <title>CVE-2026-70125 Microsoft Outlook Remote Code Execution Vulnerability</title>
       <description>Information published. This CVE was addressed by updates that were released in September 2026, but the CVE was inadvertently omitted from the September 2026 Security Updates. This is an informational change only. Customers who have already installed the September 2026 updates do not need to take any further action.</description>
       <pubDate>Wed, 23 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-57099</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-57099</link>
-      <category>CVE</category>
-      <title>CVE-2026-57099 ASP.NET Core Denial of Service Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 22 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-77886</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-77886</link>
-      <category>CVE</category>
-      <title>CVE-2026-77886 Windows DHCP Server Denial of Service Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 22 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-68824</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68824</link>
-      <category>CVE</category>
-      <title>CVE-2026-68824 Connected User Experiences and Telemetry Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 22 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69498</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69498</link>
-      <category>CVE</category>
-      <title>CVE-2026-69498 Windows Win32k Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 22 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69572</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69572</link>
-      <category>CVE</category>
-      <title>CVE-2026-69572 Windows SMB Client Information Disclosure Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 22 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69620</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69620</link>
-      <category>CVE</category>
-      <title>CVE-2026-69620 Windows DHCP Server Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 22 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.3000000000">
-      <guid
-        isPermaLink="false">CVE-2026-55134</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55134</link>
-      <category>CVE</category>
-      <title>CVE-2026-55134 Microsoft Word Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 22 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-57091</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-57091</link>
-      <category>CVE</category>
-      <title>CVE-2026-57091 Windows File History Service Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 22 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-68825</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68825</link>
-      <category>CVE</category>
-      <title>CVE-2026-68825 Windows Bind Filter Driver Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="2.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-78517</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78517</link>
-      <category>CVE</category>
-      <title>CVE-2026-78517 Microsoft Office Word Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="2.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-77901</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-77901</link>
-      <category>CVE</category>
-      <title>CVE-2026-77901 Microsoft Office Word Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="2.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-78524</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78524</link>
-      <category>CVE</category>
-      <title>CVE-2026-78524 Microsoft Office Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="2.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-78526</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-78526</link>
-      <category>CVE</category>
-      <title>CVE-2026-78526 Microsoft Office Word Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-83498</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83498</link>
-      <category>CVE</category>
-      <title>CVE-2026-83498 Windows Virtualization-Based Security (VBS) Enclave Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-63516</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-63516</link>
-      <category>CVE</category>
-      <title>CVE-2026-63516 Microsoft SharePoint Server Spoofing Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="2.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62871</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62871</link>
-      <category>CVE</category>
-      <title>CVE-2026-62871 .NET Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-63532</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-63532</link>
-      <category>CVE</category>
-      <title>CVE-2026-63532 Microsoft Office Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-68798</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68798</link>
-      <category>CVE</category>
-      <title>CVE-2026-68798 Microsoft Excel Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-68804</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68804</link>
-      <category>CVE</category>
-      <title>CVE-2026-68804 Microsoft Excel Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.4000000000">
-      <guid
-        isPermaLink="false">CVE-2026-40400</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40400</link>
-      <category>CVE</category>
-      <title>CVE-2026-40400 Windows PowerShell Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-55039</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55039</link>
-      <category>CVE</category>
-      <title>CVE-2026-55039 Microsoft Excel Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-55123</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55123</link>
-      <category>CVE</category>
-      <title>CVE-2026-55123 Microsoft PowerPoint Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Mon, 21 Sep 2026 07:00:00 -0700</pubDate>
     </item>
   </channel>
 </rss>
