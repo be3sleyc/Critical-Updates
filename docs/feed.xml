@@ -5,7 +5,137 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Mon, 28 Dec 2026 15:54:53 Z</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:30:14 Z</lastBuildDate>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-122505</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505</link>
+      <category>CVE</category>
+      <title>CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-122560</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560</link>
+      <category>CVE</category>
+      <title>CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.2000000000">
+      <guid
+        isPermaLink="false">CVE-2026-119856</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856</link>
+      <category>CVE</category>
+      <title>CVE-2026-119856 Win32k Information Disclosure Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-119872</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872</link>
+      <category>CVE</category>
+      <title>CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.3000000000">
+      <guid
+        isPermaLink="false">CVE-2026-69898</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898</link>
+      <category>CVE</category>
+      <title>CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.2000000000">
+      <guid
+        isPermaLink="false">CVE-2026-83830</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830</link>
+      <category>CVE</category>
+      <title>CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-87709</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709</link>
+      <category>CVE</category>
+      <title>CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-69386</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386</link>
+      <category>CVE</category>
+      <title>CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.2000000000">
+      <guid
+        isPermaLink="false">CVE-2026-69617</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69617</link>
+      <category>CVE</category>
+      <title>CVE-2026-69617 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-69720</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69720</link>
+      <category>CVE</category>
+      <title>CVE-2026-69720 Windows MIDI Service Module Elevation of Privileges Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.2000000000">
+      <guid
+        isPermaLink="false">CVE-2026-62703</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62703</link>
+      <category>CVE</category>
+      <title>CVE-2026-62703 Windows DWM Core Library Information Disclosure Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-62701</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62701</link>
+      <category>CVE</category>
+      <title>CVE-2026-62701 Windows Telephony Service Elevation of Privilege Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="2.1000000000">
+      <guid
+        isPermaLink="false">CVE-2018-8256</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8256</link>
+      <category>CVE</category>
+      <title>CVE-2018-8256 Microsoft PowerShell Remote Code Execution Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
     <item
       Revision="1.1000000000">
       <guid
@@ -60801,166 +60931,6 @@ The update addresses the vulnerability by correcting how the .NET web applicatio
       <title>CVE-2026-49800 Windows Web Proxy Auto-Discovery Protocol (WPAD) Elevation of Privilege Vulnerability</title>
       <description>Updated an acknowledgement. This is an informational change only.</description>
       <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62694</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62694</link>
-      <category>CVE</category>
-      <title>CVE-2026-62694 Windows Installer Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69307</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69307</link>
-      <category>CVE</category>
-      <title>CVE-2026-69307 Windows USB Audio Class driver (usbaudio.sys) Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="4.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-91728</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91728</link>
-      <category>CVE</category>
-      <title>Chromium CVE-2026-91728: Integer overflow</title>
-      <description>Information published.</description>
-      <pubDate>Tue, 29 Sep 2026 01:46:34 -0700</pubDate>
-    </item>
-    <item
-      Revision="4.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-91745</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-91745</link>
-      <category>CVE</category>
-      <title>Chromium CVE-2026-91745: Use after free</title>
-      <description>Information published.</description>
-      <pubDate>Tue, 29 Sep 2026 01:46:17 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-56172</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56172</link>
-      <category>CVE</category>
-      <title>CVE-2026-56172 Windows VHD miniport driver Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-68880</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68880</link>
-      <category>CVE</category>
-      <title>CVE-2026-68880 Windows Win32k Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="3.0000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69522</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69522</link>
-      <category>CVE</category>
-      <title>CVE-2026-69522 .NET and Visual Studio Remote Code Execution Vulnerability</title>
-      <description>Security Updates table updated.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-61930</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61930</link>
-      <category>CVE</category>
-      <title>CVE-2026-61930 Windows Kernel Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62688</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62688</link>
-      <category>CVE</category>
-      <title>CVE-2026-62688 Windows MIDI Service Module Elevation of Privileges Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.3000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62755</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62755</link>
-      <category>CVE</category>
-      <title>CVE-2026-62755 Windows DHCP Client Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-50332</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50332</link>
-      <category>CVE</category>
-      <title>CVE-2026-50332 Windows Kernel Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-50400</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50400</link>
-      <category>CVE</category>
-      <title>CVE-2026-50400 Windows App Package Installer Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-50357</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50357</link>
-      <category>CVE</category>
-      <title>CVE-2026-50357 Windows Resilient File System (ReFS) Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-50375</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50375</link>
-      <category>CVE</category>
-      <title>CVE-2026-50375 DirectX Graphics Kernel Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-50414</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50414</link>
-      <category>CVE</category>
-      <title>CVE-2026-50414 Windows Media Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-57095</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-57095</link>
-      <category>CVE</category>
-      <title>CVE-2026-57095 Win32k Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Tue, 29 Sep 2026 07:00:00 -0700</pubDate>
     </item>
   </channel>
 </rss>
