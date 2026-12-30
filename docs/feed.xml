@@ -5,7 +5,27 @@
     <title>MSRC Security Update Guide</title>
     <link>https://msrc.microsoft.com/update-guide/</link>
     <description />
-    <lastBuildDate>Tue, 29 Dec 2026 18:30:14 Z</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:30:38 Z</lastBuildDate>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-142746</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746</link>
+      <category>CVE</category>
+      <title>CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability</title>
+      <description>Updated an acknowledgement. This is an informational change only.</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
+    <item
+      Revision="1.1000000000">
+      <guid
+        isPermaLink="false">CVE-2026-145337</guid>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337</link>
+      <category>CVE</category>
+      <title>CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability</title>
+      <description>Added FAQ information. This is an informational change only.</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 -0800</pubDate>
+    </item>
     <item
       Revision="1.1000000000">
       <guid
@@ -60761,176 +60781,6 @@ The update addresses the vulnerability by correcting how the .NET web applicatio
       <title>CVE-2026-96940 Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
       <description>Weak authorization in Microsoft Exchange Server allows an authenticated attacker to elevate privileges over a network.</description>
       <pubDate>Fri, 02 Oct 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69451</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69451</link>
-      <category>CVE</category>
-      <title>CVE-2026-69451 Windows Management Instrumentation Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69504</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69504</link>
-      <category>CVE</category>
-      <title>CVE-2026-69504 Windows NTFS Information Disclosure Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69605</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69605</link>
-      <category>CVE</category>
-      <title>CVE-2026-69605 Microsoft Install Service Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69712</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69712</link>
-      <category>CVE</category>
-      <title>CVE-2026-69712 Windows Key Distribution Center Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-70562</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70562</link>
-      <category>CVE</category>
-      <title>CVE-2026-70562 Windows Audio Service Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-70125</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70125</link>
-      <category>CVE</category>
-      <title>CVE-2026-70125 Microsoft Office Outlook Remote Code Execution Vulnerability</title>
-      <description>CWE added. Informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69288</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69288</link>
-      <category>CVE</category>
-      <title>CVE-2026-69288 Windows GDI+ Information Disclosure Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69328</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69328</link>
-      <category>CVE</category>
-      <title>CVE-2026-69328 Windows Storage Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-69586</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69586</link>
-      <category>CVE</category>
-      <title>CVE-2026-69586 Microsoft Windows PDF Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62699</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62699</link>
-      <category>CVE</category>
-      <title>CVE-2026-62699 Windows Universal Disk Format File System Driver (UDFS) Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62722</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62722</link>
-      <category>CVE</category>
-      <title>CVE-2026-62722 Microsoft Brokering File System Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62758</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62758</link>
-      <category>CVE</category>
-      <title>CVE-2026-62758 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-62784</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62784</link>
-      <category>CVE</category>
-      <title>CVE-2026-62784 Microsoft Local Security Authority Server (lsasrv) Remote Code Execution Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-65787</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65787</link>
-      <category>CVE</category>
-      <title>CVE-2026-65787 Desktop Window Manager Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.6000000000">
-      <guid
-        isPermaLink="false">CVE-2026-66804</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-66804</link>
-      <category>CVE</category>
-      <title>CVE-2026-66804 Microsoft Windows Cross Device Service Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.2000000000">
-      <guid
-        isPermaLink="false">CVE-2026-61938</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61938</link>
-      <category>CVE</category>
-      <title>CVE-2026-61938 Windows Installer Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
-    </item>
-    <item
-      Revision="1.1000000000">
-      <guid
-        isPermaLink="false">CVE-2026-49800</guid>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-49800</link>
-      <category>CVE</category>
-      <title>CVE-2026-49800 Windows Web Proxy Auto-Discovery Protocol (WPAD) Elevation of Privilege Vulnerability</title>
-      <description>Updated an acknowledgement. This is an informational change only.</description>
-      <pubDate>Wed, 30 Sep 2026 07:00:00 -0700</pubDate>
     </item>
   </channel>
 </rss>
